@@ -1,0 +1,21 @@
+.notifications-button{
+}
+.notifications-button img{
+	width:100%;
+	height:100%;
+}
+.notifications-button .text{
+	position:absolute;
+	top:3px;
+	right:1.5px;
+	width:15px;
+	height:15px;
+	border-radius:9999px;
+	background-color:red;
+	font-size:14px;
+	color:var(--color-6);
+	display:none;
+}
+.notifications-button.has-notifications .text{
+	display:block;
+}

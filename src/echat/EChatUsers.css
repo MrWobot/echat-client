@@ -1,0 +1,67 @@
+.user-profiles-panel{
+	background-color:var(--color-background-2);
+}
+.user-profile{
+}
+.associates-editor-panel > .menu,
+.user-profile > .menu{
+	border-bottom:1px solid var(--color-background);
+}
+.user-profile > .menu button{
+}
+.user-profile > .menu button .text{
+}
+.user-profile > .menu button.hovering .text{
+	color:var(--color-font-2);
+}
+.user-profiles-panel .icon-field .bottom-row .text-block{
+	font-size:12px;
+	opacity:0.8;
+	background-color:var(--color-background-2);
+	height:100%;
+	box-sizing:border-box;
+}
+.user-profiles-panel .text-box,
+.user-profiles-panel .text,
+.user-profiles-panel input{
+	color:var(--color-font-1);
+	font-size:12px;
+}
+.user-profile .category{
+	border:0px solid var(--color-background);
+	background-color:var(--color-background-2);
+}
+.user-profile .category .title{
+	border-bottom:1px solid var(--color-underline-1);
+}
+.user-profile .category > .children .icon-field{
+	background-color:var(--color-background-3);
+}
+.user-profile .category .edit-button{
+	outline:0;
+	border:0;
+	width:16px;
+	height:16px;
+}
+.user-profile .category .icon{
+	padding:3px;
+}
+.user-profile .category .icon-field.multi-line .icon{
+	background-color:var(--color-background-3);
+}
+.user-profile .category .icon-field.multi-line .text{
+	min-height:30px;
+	padding:3px;
+    font-size: 14px;
+}
+.user-profile .category .select{
+    min-width: 100px;
+}
+.user-profile .category.basics{
+}
+.user-profile .category.basics .icon-field > div{
+	vertical-align:middle;
+}
+.associates-entry{
+	background-color:var(--color-background-3);
+}

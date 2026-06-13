@@ -1,0 +1,59 @@
+.user-profile-pictures .user-profile-picture{
+	min-height:100px;
+	background-color:var(--color-background-3);
+	margin-bottom:20px;
+}
+.user-profile-pictures{
+}
+.user-profile-pictures .controls{
+	box-sizing:border-box;
+	width:100%;
+}
+.user-profile-pictures .entries{
+	display:block;
+}
+.user-profile-pictures .user-profile-picture{
+	padding:5px;
+	padding:0px;
+	width:calc(100% - 20px);
+	margin-left:10px;
+	float:left;
+	box-sizing:border-box;
+}
+.user-profile-pictures.width-1 .user-profile-picture{
+	width:calc(50% - 15px);
+}
+.user-profile-pictures.width-2 .user-profile-picture{
+	width:calc(33% - 14px);
+}
+.user-profile-pictures.width-3 .user-profile-picture{
+	width:calc(25% - 13px);
+}
+.user-profile-pictures .user-profile-picture .img-wrapper{
+	aspect-ratio:1;
+	background-color:var(--color-background-2);
+	position:relative;
+	
+}
+.user-profile-pictures .user-profile-picture .img-wrapper img{
+	box-sizing:border-box;
+	width:100%;
+	height:100%;
+	
+}
+.user-profile-pictures .user-profile-picture .button-delete,
+.user-profile-pictures .user-profile-picture .button-expand-options{
+	border-radius:9999px;
+}
+.user-profile-pictures .user-profile-picture .button-delete{
+    width: 30px;
+    height: 30px;
+	bottom:0px;
+	right:0px;
+	margin-right:10px;
+}
+.user-profile-pictures .user-profile-picture .button-expand-options{
+    width: 26px;
+    height: 26px;
+	margin-top:auto;
+}

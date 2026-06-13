@@ -1,0 +1,5 @@
+.permissions-warning{
+	display:none;
+}
+.permissions-warning.visible{
+}

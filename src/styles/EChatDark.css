@@ -1,0 +1,57 @@
+:root {
+	--border-thickness-1:0px solid;
+	--color-0:white;
+	--color-background:#000000;
+	--color-background-2:#171817;
+	--color-empty-image-background:#171817;
+	--color-background-3:#1D1E20;
+	--color-background-4:#30343d;
+	--color-font-0:rgb(137, 137, 137);
+	--color-font-2:#f96a2a;
+	--color-font-3:#F45A6C;
+	--color-font-4:white;
+	--color-font-5:#777777;
+	--color-footer:rgb(220,220,220);
+	--color-2:rgb(220,220,220);
+	--above-can-probably-go:red;
+	--color-3:rgb(200,200,200);
+	--color-placeholder:rgb(200,200,200);
+	--color-forgot-password-text:rgb(200,200,200);
+	--color-4:#464646;
+	--color-active-entry-border:#f96a2a;
+	--color-5:rgb(75, 121, 161);
+	--color-log-in-text-box-border:rgb(171, 173, 179);
+	--color-font-1:#86B9B0;
+	--color-button-guest-border:rgb(237, 177, 0);
+	--color-button-guest:rgb(255, 201, 6);
+	--color-button-log-in:rgb(209	72	54);
+	--color-button-log-in-border: rgb(171,56,39);
+	--color-button-register-border: rgb(59, 89, 129);
+	--color-button-register: rgb(75, 121, 161);
+	--color-message-timestamp: rgb(137, 137, 137);
+	--color-home-button: #1d1e20;
+	--color-message-text: #E3E3E3;
+	--color-text-input-background:#222426;
+	--color-error-1: rgb(255, 40, 40);
+	--color-error-2:#F45A6C;
+	--color-popup-shadow: rgb(0 0 0 / 82%);
+	--color-cropping-frame:#F45A6C;
+	--color-cropping-frame-corner:#F45A6C;
+	--scroll-bar-handle-color:#f96a2a;
+	--color-hash-tag:#89cd51;
+	--color-mention:#a94bae;
+	--color-unseen:#322123;
+}
+.conversation-input .send-button{
+	display:none;
+}
+.scroll-bar > .bar > .inner{
+    position: relative;
+    border-radius: 6px;
+    width: calc(100% - 4px);
+    left: 2px;
+    border-color: #130929;
+    border: 1px solid var(--color-font-1);
+    box-sizing: border-box;
+    background-color: #3e838617;
+}

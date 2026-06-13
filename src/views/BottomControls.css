@@ -1,0 +1,35 @@
+.bottom-controls{
+	width:100%;
+	display:flex;
+	flex-direction:row;
+}
+.bottom-controls .filler{
+	width:100%;
+}
+.bottom-controls .button-end-action{
+	display:none;
+}
+.bottom-controls.connecting .button-end-action{
+	display:block;
+}
+.bottom-controls.connecting .button-add{
+	display:none;
+}
+.bottom-controls .button-end-action,
+.bottom-controls .button-add{
+	width:40px;
+	height:40px;
+	box-sizing:border-box;
+	border-radius:3px;
+}
+.bottom-controls .button-add img,
+.bottom-controls .button-end-action img{
+	width:100%;
+	height:100%;
+}
+.bottom-controls .button-add:hover{
+	background-color:var(--color-3);
+}
+.bottom-controls .button-end-action:hover{
+	background-color:var(--color-3);
+}

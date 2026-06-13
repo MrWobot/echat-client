@@ -1,0 +1,19 @@
+.associate-entries{
+	display:flex;
+	flex-direction:row;
+	flex-grow:1;
+    width: 100%;
+    background-color: var(--color-background-2);
+	.scroller{
+		width:100%;
+		 > .entries{
+			background-color: var(--color-background-2);
+			flex-grow:1;
+			margin-top:3px;
+			overflow:hidden;
+		}
+	}
+	.no-entries{
+		z-index:2;
+	}
+}

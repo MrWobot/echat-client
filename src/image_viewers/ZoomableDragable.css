@@ -1,0 +1,36 @@
+.zoomable-dragable{
+	width:100%;
+	height:100%;
+	max-height:100%;
+	max-width:100%;
+	overflow:hidden;
+	position:relative;
+}
+.zoomable-dragable > .image-wrapper{
+	width:100%;
+	height:100%;
+}
+.zoomable-dragable > .image-wrapper .image{
+	width:100%;
+	height:100%;
+}
+.zoomable-dragable .image-hider{
+	display:block;
+	width:100%;
+	height:100%;
+	background-color:white;
+	position:absolute;
+}
+.zoomable-dragable.show-image  .image-hider{
+	display:none;
+}
+.zoomable-dragable > .image-wrapper{
+	display:block;
+	height:auto;
+	width:auto;
+	overflow:hidden;
+	position:absolute;
+	cursor:move;
+}
+.zoomable-dragable > .image-wrapper .children{
+}

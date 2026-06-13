@@ -1,0 +1,4 @@
+.mention{
+    color: var(--color-mention);
+    border-radius: 3px;
+}

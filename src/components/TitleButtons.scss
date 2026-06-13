@@ -1,0 +1,45 @@
+.title-buttons{
+	> .heading > .title{
+		padding-left:0px;
+	}
+	.heading{
+		padding-left:0px;
+	}
+	.title{
+		margin-top:auto;
+		margin-bottom:auto;
+		box-sizing:border-box;
+		display:block;
+		button{
+			float:left;
+			box-sizing:border-box;
+			font-size:14px;
+			border-right:2px solid var(--color-background-3);
+			background-color:var(--color-background-2);
+			height:24px;
+			padding-top:0px;
+			padding-bottom:0px;
+			padding-right:4px;
+			.text{
+				line-height:24px;
+				padding-left:3px;
+			}
+			.img-wrapper{
+				display: flex;
+				justify-content: center;
+				flex-direction: column;
+				margin-top: auto;
+				margin-bottom: auto;
+				img{
+				
+				}
+			}
+		}
+	}
+	.heading{
+		box-sizing:border-box;
+		padding-top:0px;
+		padding-bottom:0px;
+		border-top:1px solid var(--color-background-2);
+	}
+}

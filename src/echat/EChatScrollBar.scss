@@ -1,0 +1,54 @@
+.scroll-bar{
+	height: 100%;
+	width: 20px;
+	flex-shrink: 0;
+	box-sizing: border-box;
+	position: relative;
+	flex-shrink:0;
+	&.hidden{
+		opacity:0.5;
+	}
+	.inner{
+		background-color:var(--color-background-3);
+	}
+	.bar{
+		.inner{
+			position:relative;
+			width:calc(100% - 4px);
+			left:calc(2px);
+			border:2px solid var(--color-font-1);
+			box-sizing:border-box;
+			background-color:var(--color-background-5);
+		}
+	}
+	&.vertical{
+		height:100%;
+		width:20px;
+		.inner{
+			
+		}
+		.bar{
+			padding-top:10px;
+			padding-bottom:10px;
+			height:50px;
+			.inner{
+				
+			}
+		}
+	}
+	&.horizontal{
+		width:100%;
+		height:20px;
+		.inner{
+			
+		}
+		.bar{
+			padding-left:10px;
+			padding-right:10px;
+			width:50px;
+			.inner{
+				
+			}
+		}
+	}
+}

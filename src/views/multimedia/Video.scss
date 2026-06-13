@@ -1,0 +1,45 @@
+.video {
+
+	> .play-button{
+		display:none;
+	}
+	> .play-button,
+	.video-player .button-play-pause{
+		position:absolute;
+		width:40px;
+		height:40px;
+		top:50%;
+		left:50%;
+		transform:translate(-50%,-50%);
+	}
+	> .play-button{		
+		opacity:0.5;
+	}
+	&.has-injected-player{
+		> .img-wrapper{
+			display:none;
+		}
+		 > .play-button{
+			display:none;
+		}
+		.options{
+			z-index:1;
+		}
+	}
+	.injectable-video-player{	
+		aspect-ratio: 1;
+		background-color: var(--color-background-2);
+		position: relative;
+		width: 100%;
+		height: 100%;
+		.video-wrapper{
+			width: 100%;
+			height: 100%;
+		}
+		.progress-bar{
+		}
+	}
+}
+.video.status-live > .play-button{
+	display:block;
+} 

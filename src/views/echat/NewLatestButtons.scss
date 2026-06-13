@@ -1,0 +1,59 @@
+
+.has-new-latest{
+	.new-messages-button,
+	.go-to-latest-button{
+		position:absolute;
+		width:100px;
+		bottom:2px;
+		left:50%;
+		transform:translate(-50%, 0);
+		display:none;
+		flex-direction:row;
+		justify-content:center;
+		height:16px;
+		background-color:var(--color-background-2);
+		border-radius:10px;
+		border-bottom-width:0px;
+		border:1px solid var(--color-font-1);
+		color:var(--color-font-1);
+		padding:0px;
+		vertical-alignment:middle;
+		box-sizing:border-box;
+		.img-wrapper{
+			box-sizing:border-box;
+			padding:0px;
+			&.left{
+				margin-left: auto;
+			}
+			&.right{
+				margin-right: auto;
+			}
+			box-sizing:border-box;
+			width:16px;
+			height:16px;
+		}
+		.text{
+			font-weight:bold;
+			line-height:16px;
+			box-sizing:border-box;
+		}
+		&.hovering{
+			border-color:var(--color-font-2);
+		}
+	}
+	&.is-not-at-end > .messages > .go-to-latest-button,
+	&.has-new-messages > .messages > .new-messages-button{
+		display:flex;
+	}
+	
+	&.is-not-at-end.has-new-messages > .messages > .go-to-latest-button{
+		display:none;
+	}
+	&.is-not-at-end.message-editor-visible  > .message > .go-to-latest-button,
+	&.has-new-messages.message-editor-visible  > .message > .new-messages-button{
+		display:none;
+	}
+	&.is-not-at-end.has-new-messages  > .message > .go-to-latest-button{
+		display:none;
+	}
+}

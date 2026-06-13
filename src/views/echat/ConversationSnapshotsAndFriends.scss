@@ -1,0 +1,54 @@
+.conversation-snapshots-and-friends{
+		background-color:var(--color-background-3);
+	display:flex;
+	flex-direction:column;
+	flex-grow:1;
+    width: 100%;
+    height: 100%;
+	box-sizing:border-box;
+	.tabs{
+		box-sizing:border-box;
+		background-color:var(--color-background-2);
+		border-bottom:3px solid var(--color-background-3);
+	}
+	.tab-button{
+		background-color:var(--color-background-3);
+		&.active{
+		
+		}
+	}
+	.conversation-snapshots,
+	.friends{
+		display:none;
+		flex-direction:column;
+		flex-grow:1;
+		position:relative;
+	}
+	.my-associates{
+		display:none;
+	}
+	&.conversation-snapshots-active .conversation-snapshots,
+	&.friends-active .my-associates{
+		display:flex;
+	}
+	&.width-css-updater-conversation-snapshots-and-friends{
+		&.width-0{
+			.conversation-snapshot .right{
+				.top{
+					padding-top:6px;
+					display:flex;
+					flex-direction:column;
+					.from{
+						padding-left:0px;
+					}
+					.sent-at{
+						margin-left:0px;
+					}
+				}
+				.message{
+					padding-left:0px;
+				}
+			}
+		}
+	}
+}

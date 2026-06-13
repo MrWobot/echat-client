@@ -1,0 +1,21 @@
+.no-entries{
+	display:none;
+	position:absolute;
+	top:50%;
+	left:50%;
+	transform:translate(-50%, -50%);
+	font-size:10px;
+	color:var(--color-font-4);
+}
+.no-entries.relative{
+	position:relative;
+	top:initial;
+	left:initial;
+	transform:none;
+	margin-left:auto;
+	margin-right:auto;
+	text-align:center;
+}
+.has-no-entries .no-entries{
+	display:block;
+}

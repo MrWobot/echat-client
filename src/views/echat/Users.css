@@ -1,0 +1,13 @@
+.users{
+}
+.users .associates-menu{
+	display:flex;
+	flex-direction:column;
+	width:100%;
+	background-color:var(--color-background-2);
+	margin-right:2px;
+	position:relative;
+}
+.users .associates-menu > *{
+	width:100%;
+}

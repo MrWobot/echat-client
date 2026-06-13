@@ -1,0 +1,60 @@
+.user-selection-field{
+	display:flex;
+	flex-direction:row;
+	.text-box{
+		background-color:transparent;
+		outline:0;
+		border:0;
+		flex-grow:1;
+		padding-left:5px;
+	}
+	.image-hover-button{
+		width:24px;
+		height:24px;
+		padding:4px;
+		display:none;
+	}
+	.image-hover-button.visible{
+		display:block;
+	}
+	.selected-user{
+		display:none;
+		background-color:transparent;
+		outline:0;
+		border:0;
+		flex-grow:1;
+		padding-left:5px;
+		font-size:14px;
+		line-height:24px;
+		font-weight:bold;
+	}
+	&.has-selected-user{
+		.selected-user{
+			display:flex;
+		}
+		.search-result-users.show-results,
+		.text-box{
+			display:none;
+		}
+	}
+	.search-result-users.show-results{
+		display:block;
+	}
+	.search-result-users .user{
+		margin-top:10px;
+	}
+	.search-result-users{
+		position: absolute;
+		padding: 0px 10px 10px 10px;
+		box-sizing: border-box;
+		z-index: 2;
+		width: 100%;
+		top:100%;
+		background-color:var(--color-background-2);
+		border:var(--border-thickness-1) var(--color-4);
+		border-top:1px solid var(--color-background);
+		box-shadow:0px 0px 16px 0px var(--color-popup-shadow);
+		display:none;
+		overflow-y:auto;
+	}
+}

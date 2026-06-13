@@ -1,0 +1,23 @@
+.message-small-menu{
+	position:absolute;
+	padding:1px;
+	box-sizing:border-box;
+	padding-right:6px;
+	background-color:var(--color-background-2);
+	border-radius:4px;
+	display:none;
+	padding:3px;
+}
+.message-small-menu.visible{
+	display:flex;
+}
+.message-small-menu button{
+	width:20px;
+	height:20px;
+	margin-left:3px;
+	margin-right:3px;
+}
+.message-small-menu.is-me .reply,
+.message-small-menu.is-not-me .edit{
+	display:none;
+}

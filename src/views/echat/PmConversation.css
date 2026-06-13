@@ -1,0 +1,22 @@
+.pm-conversation{
+	display:none;
+}
+.pm-conversation.visible{
+	display:flex;
+}
+.pm-conversation .header{
+	display:flex;
+	flex-direction:row;
+	background-color:var(--color-background-3);
+	padding:3px;
+}
+.pm-conversation .description{
+	color:var(--color-font-1);
+	font-weight:bold;
+	padding-left:4px;
+	font-size:14px;
+	cursor:pointer;
+}
+.pm-conversation .description:hover{
+	text-decoration:underline;
+}

@@ -1,0 +1,30 @@
+.category{
+    display: inline-block;
+	flex-direction:column;
+	padding-ignored:3px;
+	box-sizing:border-box;
+	padding-bottom:5px;
+	padding-right:0px;
+}
+.category > .title{
+	box-sizing:border-box;
+	font-size:14px;
+	line-height:16px;
+	font-weight:bold;
+	padding-left:2px;
+	padding-right:3px;
+}
+.category > .children{
+	
+}
+.category > .children > div{
+}
+.category > .children > .icon-field{
+    margin-right: 5px;
+}
+.category.not-visible{
+	display:none;
+}
+.category .icon{
+	padding:3px;
+}

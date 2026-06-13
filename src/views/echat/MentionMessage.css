@@ -1,0 +1,6 @@
+.mention-message{
+	cursor:pointer;
+}
+.mention-message.unseen{
+	background-color:var(--color-unseen);
+}

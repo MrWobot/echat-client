@@ -1,0 +1,8 @@
+.drag-drop-zone{
+    border: 2px dashed white;
+	min-width:100px;
+	min-height:100px;
+}
+.drag-drop-zone .text{
+	pointer-events:none;
+}

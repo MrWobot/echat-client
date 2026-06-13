@@ -1,0 +1,65 @@
+.conversation-snapshot{
+	width:100%;
+	position:relative;
+	padding:3px;
+	box-sizing:border-box;
+    cursor: pointer;
+	margin-bottom:3px;
+	background-color:var(--color-background-3);
+	.avatar{
+	}
+	.right{
+		max-height: 110px;
+		padding: 0 1px 0 40px;
+		.top{
+			overflow: hidden;
+			.from{
+				cursor: pointer;
+				font-size: 11px;
+				font-weight: bold;
+				color: var(--color-font-1);
+			}
+		}
+		.message-at{
+			margin: 1px 0 0 1px;
+			color:var(--color-message-timestamp);
+			font-size: 9px;
+			vertical-align: baseline;
+		}
+		.bottom{
+			line-height: 20px;
+			margin-top: 2px;
+			font-size: 15px;
+			word-wrap: break-word;
+			overflow: hidden;
+			display:flex;
+			flex-direction:row;
+			.message{
+				max-width:100%;
+			}
+			.content{
+				line-height: 20px;
+				font-size: 12px;
+				height:20px;
+				white-space: nowrap;
+				opacity: 0.8;
+				text-overflow:ellipsis;
+				overflow: hidden;
+				flex-grow:1;
+			}
+			.message-at{
+				line-height: 20px;
+				font-size: 10px;
+				word-wrap: break-word;
+				overflow: hidden;
+				flex-shrink:0;
+			}
+		}
+	}
+	.inner{
+		background-color:transparent;
+	}
+	&.unseen{
+		background-color:var(--color-unseen);
+	}
+}

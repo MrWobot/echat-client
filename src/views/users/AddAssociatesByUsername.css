@@ -1,0 +1,40 @@
+.add-associates .by-username{
+	
+	background-color:var(--color-background-3);
+	padding:10px;
+	display:flex;
+	flex-direction:column;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    max-width: calc(100% - 30px);
+	width:400px;
+}
+.add-associates .by-username .user-selection-field{
+	background-color:var(--color-background-2);
+	margin-left:auto;
+	margin-right:auto;
+	position:relative;
+}
+.add-associates .by-username .invite-button{
+	padding:0px;
+	border-radius:3px;
+	padding-left:4px;
+	padding-right:4px;
+}
+.add-associates .by-username .invite-button .img-wrapper{
+	width:26px;
+}
+.add-associates .by-username .invite-button .text{
+	padding:4px;
+}
+.add-associates > .by-username > .inner > div{
+	margin-top:10px;
+	width:100%;
+}
+.add-associates .by-username .inner > button{
+	margin-top:10px;
+	margin-left:auto;
+	margin-right:auto;
+	background-color:var(--color-background-2);
+}

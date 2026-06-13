@@ -1,0 +1,48 @@
+﻿.slider {
+    background-color: #cccccc;
+    box-sizing: border-box;
+	position:relative;
+
+}
+.slider.vertical{
+    width: 10px;
+    padding: 15px 0px 15px 0px;
+
+}
+.slider.horizontal{
+    height: 10px;
+    padding:0px 15px 0px 15px;
+
+}
+.slider > .inner {
+	box-sizing: border-box;
+	background-color: #2222aa;
+	margin: 0 auto;
+	position: absolute;
+} 
+.slider.vertical > .inner {
+	width: 0px;
+	top: 15px;
+	bottom: 15px;
+	margin-left:50%;
+}
+.slider.horizontal > .inner {
+	height: 0px;
+	left: 15px;
+	right: 15px;
+	margin-top:5px;
+}
+.slider .handle {
+    width: 20px;
+    height: 20px;
+    border-radius: 8px;
+    background-color: #2c6ac1;
+    margin-left: -10px;
+    margin-top: -10px;
+    position:absolute;
+    cursor:pointer;
+}
+.slider .handle.active {
+    background-color: #250ba8;
+}
+

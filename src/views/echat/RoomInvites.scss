@@ -1,0 +1,86 @@
+.room-invites{
+	height:auto;
+	width:400px;
+	max-height:90%;
+	background-color:var(--color-background-3);
+	.invite-button {
+		.img-wrapper{
+			width:16px;
+		}
+	}
+	.sent-invites-button{
+		.img-wrapper{
+			width:30px;
+		}
+	}
+	.received-invites-button .img-wrapper{
+		width:16px;
+	}
+	&.showing-invite .title .invite-button,
+	&.showing-received-invites .title .received-invites-button,
+	&.showing-sent-invites .title .sent-invites-button{
+		color:var(--color-font-2);
+		font-size:16px;
+		line-height:26px;    
+		background-color: var(--color-background-3);
+	}
+	
+	.invite,
+	.received-invites,
+	.sent-invites{
+		position:relative;
+		display:none;
+		.entries{
+			min-height:30px;
+			box-sizing:border-box;
+			padding:3px;
+			padding-bottom:0px;
+			display:flex;
+			flex-direction: column;
+			background-color:var(--color-background-2);
+			overflow-y:auto;
+			> div{
+			}
+		}
+	}
+	
+	&.showing-invite .invite,
+	&.showing-received-invites .received-invites,
+	&.showing-sent-invites .sent-invites{
+		display:block;
+	}
+	
+	.inner > button{
+		padding:0px;
+		border-radius:3px;
+		padding-left:4px;
+		padding-right:4px;
+		margin-top:10px;
+		margin-left:auto;
+		margin-right:auto;
+		background-color:var(--color-background-2);
+		.text{
+			padding:4px;
+		}
+		.img-wrapper{
+			width:26px;
+		}
+	}
+	.selection-field{
+		margin-top:3px;
+		background-color:var(--color-background-2);
+	}
+	.invite{	
+		.send-invite-button {
+			margin-left: auto;
+			margin-right: auto;
+			margin-top:3px;
+			padding-right:6px;
+			padding-left:6px;
+			background-color:var(--color-background-2);
+			.img-wrapper{
+				width:20px;
+			}
+		}
+	}
+}

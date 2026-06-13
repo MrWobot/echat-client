@@ -1,0 +1,42 @@
+.tooltip {
+  opacity: 0;
+  transition: opacity 0.3s;
+  position: fixed;
+  display: none;
+  border-bottom: 1px dotted black;
+  background-color:white;
+  color:var(--text-color-1);
+  border-radius:10px;
+  top:0px;
+  padding:10px;
+  box-shadow: 0px 0px 6px 0px rgb(0 0 0 / 85%);
+}
+.tooltip >.tooltiptext{
+}
+.tooltip.visible{
+  display: block;
+}
+.tooltip.visible.faded-in{
+  opacity: 1;
+  transition: opacity 1s;
+}
+.tooltip.visible >.tooltiptext{
+}
+.tooltip > .triangle{
+    position: absolute;
+    top: calc(50% - 10px);
+  width: 0; 
+  height: 0; 
+}
+.tooltip.align-right> .triangle{
+    left: -10px;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent; 
+  border-right:10px solid white;
+}
+.tooltip.align-left> .triangle{ 
+    right: -10px;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent; 
+  border-left:10px solid white; 
+}

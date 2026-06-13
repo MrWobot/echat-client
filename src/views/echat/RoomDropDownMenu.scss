@@ -1,0 +1,11 @@
+.menu .room-drop-down-menu{
+	top:36px;
+	.button-settings{
+		display:none;
+	}
+	&.i-am-administrator{
+		.button-settings{
+			display:flex;
+		}
+	}
+}

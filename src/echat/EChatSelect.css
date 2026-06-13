@@ -1,0 +1,8 @@
+.select{
+	background-color:var(--color-background-2);
+}
+.select select{
+	background-color:var(--color-background-2);
+	border:0px;
+	width:100%;
+}

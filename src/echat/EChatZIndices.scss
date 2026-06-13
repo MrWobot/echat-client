@@ -1,0 +1,19 @@
+.message-small-menu{
+	z-index:10;
+}
+.generic-popup-menu{
+    z-index: 10;
+}
+.generic-popup-menu-blocker
+{
+	.generic-popup-menu{
+		z-index:0;
+	}
+    z-index: 10;
+}
+.entries-search{
+	z-index:15;
+}
+.video-player.maximized{
+	z-index:20;
+}

@@ -1,0 +1,46 @@
+.calendar-button{
+	display:flex;
+	flex-direction:row;
+}.calendar-button img{
+	width:22px;
+	height:22px;
+	position:relative;
+	top:3.5px;
+}
+.calendar-button .text{
+	padding-left:5px;
+	padding-right:2px;
+}
+.calendar-button .day-month{
+}
+.calendar-button .year{
+	position:relative;
+	top:-1px;
+}
+.calendar-button .alert{
+	top:13px;
+	width:15px;
+	height:15px;
+	right:6.3px;
+	position:absolute;
+	border-radius:9999px;
+	background-color:red;
+	font-size:14px;
+	color:var(--color-6);
+	display:none;
+}
+.calendar-button.has-coming-up .alert{
+	display:block;
+}
+.calendar-button:hover img{
+	width:24px;
+	height:24px;
+	top:2.5px;
+}
+
+.calendar-button:hover .text{
+	padding-right:0px;
+}
+.calendar-button:hover .alert{
+	right:7.3px;
+}

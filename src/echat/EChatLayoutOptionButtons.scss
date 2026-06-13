@@ -1,0 +1,16 @@
+.layout-option-buttons{
+	height:100%;
+	display:flex;
+	flex-direction:row;
+	margin-left:auto;
+	button{
+		margin-top:auto;
+		margin-bottom:auto;
+		border-radius:3px;
+		padding:3px;
+		box-sizing:border-box;
+		width:24px;
+		&.active{
+		}
+	}
+}

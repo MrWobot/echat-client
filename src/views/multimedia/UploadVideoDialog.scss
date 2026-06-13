@@ -1,0 +1,10 @@
+.upload-picture-dialog{
+	.cropper{
+		display:flex;
+		width:100%;
+		flex-direction:column;
+		flex-grow:1;
+		box-sizing:border-box;
+		min-width:100%;
+	}
+}

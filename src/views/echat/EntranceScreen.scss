@@ -1,0 +1,181 @@
+.entrance-screen{
+	position:absolute;
+	width:100%;
+	height:100%;
+    top: 0px;
+	display:none;
+	&.visible{
+		display:block;
+	}
+	.main-logo{
+		display: block;
+		width: 170px;
+		height: 45px;
+		margin: 50px auto;
+	}
+	.about{
+		margin: 10px 0px 30px 0px;
+		font-size: 17px;
+		font-weight: bold;
+		text-align:center;
+		display:none;
+	}
+}
+.log-in{
+	font-family:monospace;
+	margin:auto;
+	width:300px;
+	max-width:90%;
+	max-width:calc(100% - 30px);
+	padding:6px;
+	height:auto;
+    top: 50%;
+	left:50%;
+	transform:translate(-50%, -50%);
+	position:absolute;
+    background-color: rgb(35 34 35 / 51%);
+	box-sizing:border-box;
+	border-radius:3px;
+	> .title{
+		background-color: transparent;
+		width: 100%;
+		text-align: center;
+		font-size: 18px;
+		font-weight: bold;
+		display: inline-block;
+		.text{
+			margin-right:auto;
+			color: var(--color-font-2);
+			background-color:transparent;
+			font-size:20px;
+			font-weight:bold;
+			margin-bottom:4px;
+		}
+	}
+	> .inner{
+		border:var(--border-thickness-1) var(--color-5);
+	}
+	.field{
+	}
+	.fields .field{
+		background-color:transparent;
+		padding:6px;
+		box-sizing:border-box;
+		.title{
+			text-align: left;
+			font-weight: bold;
+			font-size: 14px;
+			font-family: monospace;
+			margin-bottom: 5px;
+			color:var(--color-font-1);
+		}
+		.text-box,
+		input.text-box:-internal-autofill-selected{
+			width: 96%;
+			border: 2px solid #7b8fa1;
+			background-color:transparent !important;
+			border-radius:3px;
+			padding: 4px;
+			height: 20px;
+			margin-bottom: 3px;
+			outline: none;
+			width:100%;
+		}
+	}
+	&.username-invalid .fields .text-box-username,
+	&.email-invalid .fields .text-box-email,
+	&.password-invalid .fields .text-box-password,
+	&.confirmation-email-invalid .fields .text-box-confirmation-email{ 
+		border-color:var(--color-error-1);
+	}
+	.fields .error-message{
+		color:var(--color-error-1);
+		font-size:12px;
+		line-height:14px;
+		margin-top: 3px;
+		width: 90%;
+		font-weight:normal;
+		text-align:center;
+	}
+	.fields .text-box::placeholder{
+		color: var(--color-placeholder);
+	}
+	.fields  button{
+		height: 25px;
+		margin: 15px auto;
+		border: 1px solid;
+		border-radius: 1px;
+		font-size: 14px;
+		font-weight: bold;
+		cursor: pointer;
+		align-self:flex-start;
+		padding-left: 10px;
+		padding-right: 10px;
+	}
+	.fields button{
+		color: var(--color-font-1);
+		border-color: var(--color-button-register-border);
+		border:2px solid var(--color-font-2);
+		border-radius:3px;
+	}
+	.fields .button-switch-to-forgot-password{
+		color: var(--color-0);
+		font-weight:normal;
+		border:0px;
+		text-decoration:underline;
+		margin-top:0px;
+	}
+	.fields  button:focus{
+	}
+	.title  button{
+		cursor: pointer;
+		float: right;
+		color: var(--color-font-1);
+		border:0;
+		font-weight: bold;
+		font-size: 14px;
+		margin-left:10px;
+		background-color:transparent;
+		padding-left:3px;
+		padding-right:3px;
+	}
+	&.register-action.registration-email-optional .optional
+	{
+		padding-left:12px;
+		font-size:12px;
+		line-height:10px;
+		position:relative;
+		top:-2px;
+	}
+
+	.title .button-switch-to-forgot-password{
+		border:0;
+		color:var(--color-forgot-password-text);
+	}
+	.title .button-switch-to-forgot-password:focus{
+		color:var(--color-5);
+	}
+	&.log-in-action .button-log-in,
+	&.log-in-action .button-switch-to-forgot-password,
+	&.log-in-action .button-switch-to-register
+	{
+	
+	}
+
+	&.log-in-action .text-box-confirmation-email{
+	}
+	&.register-action .button-register,
+	&.register-action .button-switch-to-log-in{
+	}
+	&.forgot-password-action .button-switch-to-forgot-password,
+	&.forgot-password-action .text-box-confirmation-email,
+	&.forgot-password-action .text-box-password{
+	}
+	&.forgot-password-action .button-send-reset-email,
+	&.forgot-password-action .button-switch-to-log-in,
+	&.forgot-password-action .button-switch-to-register{
+	}
+	&.forgot-password-action .button-switch-to-log-in,
+	&.forgot-password-action .button-switch-to-register{
+	}
+}

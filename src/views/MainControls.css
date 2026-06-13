@@ -1,0 +1,49 @@
+.main-controls{
+	height:auto;
+}
+.main-controls .log-in-button,
+.main-controls .log-out-button{
+	float:right;
+	margin-right:10px;
+	color:var(--color-5);
+	display:none;
+	line-height:20px;
+}
+.main-controls .log-in-button:hover,
+.main-controls .log-out-button:hover{
+	color:var(--color-6);
+}
+.not-logged-in .main-controls .log-in-button{
+	display:block;
+}
+.main-controls .login-button:hover{
+	color:var(--color-6);
+}
+.main-controls .schedule-button,
+.main-controls .calendar-button,
+.main-controls .account-button{
+	width:36px;
+	height:36px;
+	padding:3px;
+	top:-2px;
+	float:right;
+	position:relative;
+	margin-right:5px;
+	border-radius:9999px;
+	background-color:var(--color-1);
+	color:var(--color-4);
+}
+.main-controls .calendar-button{
+	width:auto;
+}
+.main-controls .schedule-button:hover{
+	padding:2px;
+}
+.not-logged-in .main-controls .schedule-button,
+.not-logged-in .main-controls .calendar-button,
+.not-logged-in .main-controls .account-button,
+.not-logged-in .main-controls .notifications-button,
+.not-logged-in .main-controls .conversations-button,
+.not-logged-in .main-controls .associates-button{
+	display:none;
+}

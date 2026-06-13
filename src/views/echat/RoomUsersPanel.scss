@@ -1,0 +1,61 @@
+.room-users-panel{
+	flex-basis:200px;
+	flex-grow:0;
+    flex-shrink: 0;
+	display:flex;
+	flex-direction:column;
+	background-color:var(--color-background-2);
+	margin-right:2px;
+    overflow-x: hidden;
+    overflow-y: hidden;
+	position:relative;
+	.user{
+		padding-left:4px;
+		padding-right:4px;
+		margin-top:3px;
+	}
+	.spinner{
+		display:none;
+		position:absolute;
+		top:50%;
+		left:50%;
+		transform:translate(-50%, -50%);
+	}
+	&.loading .spinner{
+		display:block;
+	}
+	.filters{
+		color:var(--color-font-1);
+		display: flex;
+		flex-direction:row;
+		padding:3px;
+		padding-left:0px;
+		box-sizing:border-box;
+		.image-hover-text-button{
+			background-color:var(--color-background-3);
+			border-radius:3px;
+			display:flex;
+			flex-direction:row-reverse;
+			float:left;
+			margin-left:3px;
+			font-size:14px;
+			border:2px solid var(--color-background-4);
+			padding-left:1px;
+			padding-right:1px;
+			padding-top:0px;
+			padding-bottom:0px;
+			box-sizing:border-box;
+			.img-wrapper{
+				height:20px;
+				padding:4px;
+				box-sizing:border-box;
+			}
+		}
+	}
+	&.username-ascending .sort-username-ascending-button,
+	&.username-descending .sort-username-descending-button,
+	&.online-ascending .sort-online-ascending-button,
+	&.online-descending .sort-online-descending-button{
+		display:none;
+	}
+}

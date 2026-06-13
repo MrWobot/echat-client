@@ -1,0 +1,86 @@
+.scheduled-maintenance-dialog{
+	position:fixed;
+	top:10px;
+	left:50%;
+	transform:translate(-50%, 0%);
+	z-index:100;
+	width:500px;
+	max-width:90%;
+	min-height:100px;
+	background-color:red;
+	border-radius:6px;
+	padding:6px;
+	background-color:#041421;
+	color:white;
+	border:1px solid red;
+	font-size:14px;
+	text-align:center;
+}
+.scheduled-maintenance-dialog .time{
+	font-size:16px;
+}
+.scheduled-maintenance-dialog .time,
+.scheduled-maintenance-dialog .underline{
+	text-decoration:underline;
+}
+.scheduled-maintenance-dialog .title{
+	font-size:16px;
+	margin-bottom:3px;
+}
+.scheduled-maintenance-dialog .key-value{
+	display:flex;
+	display:inline-block;
+	width:100%;
+	margin-bottom:4px;
+}
+.scheduled-maintenance-dialog .be-back-by{
+	margin-bottom:3px;
+}
+.scheduled-maintenance-dialog .sorry{
+	margin-bottom:3px;
+}
+.scheduled-maintenance-dialog .key-value .key{
+	padding-right:10px;
+}
+.scheduled-maintenance-dialog .from{
+	font-style:italic;
+	text-decoration:underline;
+}
+
+.scheduled-maintenance-dialog .close-button{
+	border:0;
+	width:20px;
+	height:20px;
+	padding:2px;
+	position:relative;
+	top:-5px;
+	right:-4px;
+	float:right;
+	cursor:pointer;
+}
+.scheduled-maintenance-dialog .close-button img{
+	width:100%;
+	height:100%;
+}
+
+	.scheduled-maintenance-dialog .key-value .key,
+	.scheduled-maintenance-dialog .key-value .value{
+		display: block;
+	}
+	.scheduled-maintenance-dialog .key-value .key{
+		font-weight: bold;
+	}
+
+@media screen and (max-width: 410px){
+	.scheduled-maintenance-dialog .colon{
+		display:none;
+	}
+}
+@media screen and (max-width: 410px){
+	.scheduled-maintenance-dialog .title{
+		font-size:14px;
+	}
+	.scheduled-maintenance-dialog{
+		font-size:12px;
+	}
+}

@@ -1,0 +1,130 @@
+.user-profile{
+	width:100%;
+	height:100%;
+	box-sizing:border-box;
+	display:block;
+	flex-direction:column;
+	> .menu{
+		width:100%;
+		display:flex;
+		flex-direction:row;
+		padding:3px;
+		box-sizing:border-box;
+		button{
+		}
+		button.active .text{
+			text-decoration:underline;
+		}
+	}
+	.scroller{
+		height: 100%;
+		position: relative;
+		display: flex;
+		flex-direction:row;
+		overflow: hidden;
+		.scroll-bar{
+			.bar{
+			}
+		}
+		> .child{
+			width: 100%;
+			max-height: 100%;
+			box-sizing: border-box;
+			overflow-y: hidden;
+			overflow-x: hidden;
+			padding:5px;
+			padding-right:0px;
+		}
+	}
+	.info,
+	.user-profile-pictures{
+		display:none;
+		flex-direction:column;
+		flex-grow:1;
+	}
+	.user-profile-pictures > .menu{
+		width:100%;
+	}
+	.user-profile-pictures .button-add{
+		width:26px;
+		height:26px;
+		margin-left:auto;
+		border:0px;
+		outline:0px;
+	}
+	.user-profile-pictures .button-add img{
+		width:100%;
+		height:100%;
+	}
+	&.info-showing .info{
+		display:block;
+	}
+	&.pictures-showing .user-profile-pictures{
+		display:flex;
+	}
+	.first-name,
+	.middle-names,
+	.surname{
+		height:34px;
+	}
+	.middle-names .bottom-row,
+	.surname .bottom-row{
+		padding-top:0px;
+	}
+	.visible-to{
+		margin-top: 0px;
+	}
+	.visible-to .title{
+		font-weight: normal;
+	}
+	.icon-field{
+		min-width:100px;
+		min-height:43px;
+	}
+	.icon-field.not-visible{
+		display:none;
+	}
+
+	.info>.category{
+		width:100%;
+		border-bottom:1px solid var(--color-background-3);
+	}
+	.info .group{
+		padding-right:5px;
+	}
+	&.grid{
+		.info.width-1>.category.single-child .children{
+			padding-right:50%;
+		}
+		.info.width-2>.category.single-child .children{
+			padding-right:66.6%;
+		}
+		.info.width-3>.category.single-child .children{
+			padding-right:66.6%;
+		}
+		.info>.group{
+			width:50%;
+		}
+		.info.width-1>.category.multiple-children .children > *{
+			width:50%;
+		}
+		.info.width-2>.category.multiple-children .children > *{
+			width:33.3%;
+		}
+		.info.width-3>.category.multiple-children .children > *{
+			width:33.3%;
+		}
+		.info >.category.multiple-children{
+			width:100%;
+		}
+	}
+	.spinner{
+		position:absolute;
+		top:50%;
+		left:50%;
+		transform:translate(-50%, -50%);
+	}
+	&.not-editingignore .category.location > .children{
+		width:100%;
+	}
+}

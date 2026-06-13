@@ -1,0 +1,45 @@
+.add-administrator-menu.generic-popup-menu{
+	width:300px;
+	.heading{
+		background-color:var(--color-background-3);
+	}
+	.inner{
+		overflow-y:visible;
+		background-color:var(--color-background-3);
+		.user-selection-field{
+			background-color:var(--color-background-2);
+		}
+		.multi-select{
+			margin-top:3px;
+			background-color:var(--color-background-2);
+			.text{
+				background-color:var(--color-background-2);
+				.inner{
+					background-color:var(--color-background-2);
+				}
+			}
+		}
+		.add-button{
+			margin-top:3px;
+			margin-left:auto;
+			margin-right:auto;
+			border-radius:3px;
+			padding-top:1px;
+			padding-bottom:0px;
+			padding-right:4px;
+			padding-left:4px;
+			background-color:var(--color-background-2);
+			opacity:0.5;
+			.img-wrapper{
+				width:24px;
+			}
+			.text{
+				font-size:16px;
+				line-height:26px;
+			}
+		}
+	}
+	&.filled-in .add-button{
+		opacity:1;
+	}
+}

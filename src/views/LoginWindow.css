@@ -1,0 +1,106 @@
+.login-window{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.login-window > .inner{
+	border:1px solid var(--color-5);
+}
+.login-window .tab .name{
+	padding-left:2px;
+	font-family:var(--font-family);
+}
+.login-window .tab .filler{
+	display:none;
+}
+.login-window .main{
+	display:flex;
+	flex-direction:column;
+	padding-bottom:6px;
+}
+.login-window .main .text-box{
+    width: 90%;
+    border: 1px solid var(--color-3);
+    margin: auto;
+    margin: auto;
+    margin-top: 6px;
+    font-family: var(--font-family);
+    background-color: transparent;
+    color: var(--color-5);
+}
+.login-window.email-invalid .main .text-box-email,
+.login-window.password-invalid .main .text-box-password,
+.login-window.confirmation-email-invalid .main .text-box-confirmation-email{ 
+	border-color:var(--color-error-1);
+}
+.login-window .main .error-message{
+    font-family: var(--font-family);
+	color:var(--color-error-1);
+	
+    margin: auto;
+    margin-top: 6px;
+    width: 90%;
+	font-size:12px;
+	line-height:14px;
+	font-weight:normal;
+	text-align:center;
+}
+.login-window .main .text-box::placeholder{
+    color: var(--color-3);
+    font-family: var(--font-family);
+}
+.login-window .main > button{
+	width:90%;
+	margin:auto;
+	box-sizing:border-box;
+	margin-top:6px;
+	border:1px solid var(--color-3);
+    font-family: var(--font-family);
+	display:none;
+}
+.login-window .main > button:focus{
+	border-color:var(--color-5);
+}
+.login-window .main > .button-switch-to-log-in,
+.login-window .main > .button-switch-to-register{
+	border:1px solid var(--color-2);
+	color:var(--color-4);
+}
+
+.login-window .main .button-switch-to-forgot-password{
+	border:0;
+	color:var(--color-3);
+	text-decoration:underline;
+}
+.login-window .main .button-switch-to-forgot-password:focus{
+	color:var(--color-5);
+}
+.login-window.log-in-action .button-log-in,
+.login-window.log-in-action .button-switch-to-forgot-password,
+.login-window.log-in-action .button-switch-to-register
+{
+	display:block;
+}
+
+.login-window.log-in-action .text-box-confirmation-email{
+	display:none;
+}
+.login-window.register-action .button-register,
+.login-window.register-action .button-switch-to-log-in{
+	display:block;
+}
+.login-window.forgot-password-action .button-switch-to-forgot-password,
+.login-window.forgot-password-action .text-box-confirmation-email,
+.login-window.forgot-password-action .text-box-password{
+	display:none;
+}
+.login-window.forgot-password-action .button-send-reset-email,
+.login-window.forgot-password-action .button-switch-to-log-in,
+.login-window.forgot-password-action .button-switch-to-register{
+	display:block;
+}
+.login-window.forgot-password-action .button-switch-to-log-in,
+.login-window.forgot-password-action .button-switch-to-register{
+	color:var(--color-4);
+}

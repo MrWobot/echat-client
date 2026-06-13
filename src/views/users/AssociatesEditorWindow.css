@@ -1,0 +1,57 @@
+.associates-editor-window{
+}
+.associates-editor-window > .inner > .main{
+	display:flex;
+	flex-direction:row;
+	overflow-y:hidden;
+}
+.associates-editor-window > .inner > .main > .menu,
+.associates-editor-window > .inner > .main > .content{
+	height:100%;
+}
+.associates-editor-window > .inner > .main > .menu{
+	width:220px;
+	border-right:1px solid var(--color-5);
+	margin-right:1px;
+}
+.associates-editor-window > .inner > .main > .content{
+	flex-grow:1;
+	overflow-y:auto;
+}
+
+.associates-editor-window .associates-menu{
+	display:none;
+}
+.associates-editor-window.associates-menu-visible .associates-menu{
+	display:flex;
+}
+
+.associates-editor-window .add-associates{
+	display:none;
+	position:relative;
+	height:100%;
+}
+.associates-editor-window.add-associates-visible .add-associates{
+	display:flex;
+}
+
+.associates-editor-window .my-associate{
+	display:none;
+}
+.associates-editor-window.my-associate-visible .my-associate{
+	display:flex;
+}
+
+.associates-editor-window .received-requests{
+	display:none;
+}
+.associates-editor-window.received-requests-visible .received-requests{
+	display:flex;
+}
+
+.associates-editor-window .sent-requests{
+	display:none;
+}
+.associates-editor-window.sent-requests-visible .sent-requests{
+	display:flex;
+}

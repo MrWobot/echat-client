@@ -1,0 +1,89 @@
+.message{
+	position:relative;
+	padding:3px;
+	box-sizing:border-box;
+}.message .inner{
+	background-color:var(--color-background-3);
+	position:relative;
+	min-height:40px;
+}
+.message .ignored-inner{
+	color:var(--color-message-timestamp);
+	font-size:12px;
+	line-height:26px;
+	background-color:var(--color-background-3);
+	position:relative;
+	display:flex;
+	flex-direction:row;
+}
+.message .ignored-description{
+	padding-right:10px;
+}
+.message.show-ignored .ignored-inner{
+	height:26px;
+}
+.message .button-hide,
+.message.show-ignored .button-show{
+	display:none;
+}
+.message .button-show,
+.message.show-ignored .button-hide{
+	display:flex;
+}
+
+.message .avatar{
+    position: absolute;
+    top: 3px;
+    left: 3px;
+}
+.message .right{
+    padding: 0 3px 0 40px;
+}
+.message .right .top{
+    line-height: 14px;
+    overflow: hidden;
+}
+.message .right .top .from{
+	cursor: pointer;
+    font-size: 11px;
+    font-weight: bold;
+    color: var(--color-font-1);
+	text-overflow: ellipsis;
+	overflow:hidden;
+	white-space: nowrap;
+}
+.message .right .top .sent-at{
+	
+    margin: 1px 0 0 5px;
+	color:var(--color-message-timestamp);
+    font-size: 9px;
+    vertical-align: baseline;
+}
+.message .right .bottom{
+    min-height: 20px;
+    line-height: 20px;
+    margin-top: 2px;
+    font-size: 15px;
+    word-wrap: break-word;
+    word-break: break-word;
+    max-height: 80px;
+    overflow: hidden;
+	color:var(--color-message-text);
+}
+.message .emoticon{
+	width:16px;
+	height:16px;
+	display:inline-block;
+	vertical-align:text-bottom;
+}
+
+@media screen and (max-width: 300px){
+	
+	.message .right .top{
+		display:flex;
+		flex-direction:column;
+	}	
+	.message .right .top .sent-at{
+		margin-left:0px;
+	}
+}

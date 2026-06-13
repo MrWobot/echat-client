@@ -1,0 +1,114 @@
+.user-popup-menu.generic-popup-menu{
+	transform:translate(0px, 0px);
+	display:none;
+    height: auto;
+    z-index: 100;
+	font-size:14px;
+    position: absolute;
+    width: auto;
+    min-height: 120px;
+    z-index: 50;
+	flex-direction:column;
+}
+.user-popup-menu.visible{
+	display:flex;
+}
+.user-popup-menu.generic-popup-menu .title{
+    font-weight: bold;
+	padding:0px;
+	border-bottom:var(--border-thickness-1) var(--color-font-1);
+    font-size: 14px;
+	padding-left:3px;
+}
+.user-popup-menu.generic-popup-menu .inner{
+	display:flex;
+	flex-direction:row;
+	background-color:transparent;
+}
+.user-popup-menu .right{
+	flex-grow:1;
+	display:flex;
+	flex-direction:column;
+	padding-left:20px;
+	justify-content:space-evenly;
+	padding-right:20px;
+}
+.user-popup-menu.visible{
+	display:block;
+}
+.user-popup-menu .avatar{
+    width: 120px;
+    height: 120px;
+	border-radius:0px;
+}
+.user-popup-menu .option-button{
+	border:0;
+    display: flex;
+	cursor:pointer;
+}
+.user-popup-menu .option-button .text{
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: var(--color-font-1);
+    font-weight: bold;
+	overflow:hidden;
+	text-align:left;
+	padding-left:4px;
+	line-height:20px;
+}
+.user-popup-menu.is-me .button-profile,
+.user-popup-menu.is-me .button-add-friend,
+.user-popup-menu.is-me .button-remove-friend,
+.user-popup-menu.is-me .button-ignore,
+.user-popup-menu.is-me .button-unignore,
+.user-popup-menu .button-alter-friend,
+.user-popup-menu.is-me .button-report,
+.user-popup-menu.is-me .button-pm{
+    display: none;
+}
+
+.user-popup-menu.is-ignored .button-ignore,
+.user-popup-menu.is-not-ignored .button-unignore{
+	display:none;
+}
+.user-popup-menu.is-not-me .button-my-profile,
+.user-popup-menu.is-not-me .button-account-options,
+.user-popup-menu.is-not-me .button-register,
+.user-popup-menu.is-not-me .button-log-out,
+.user-popup-menu .button-alter-friend{
+    display: none;
+}
+.user-popup-menu.is-not-friend .button-remove-friend,
+.user-popup-menu.is-pending-friend .button-remove-friend,
+.user-popup-menu.is-friend .button-add-friend,
+.user-popup-menu.is-pending-friend .button-add-friend,
+.user-popup-menu .button-ban,
+.user-popup-menu .button-unban
+{
+    display: none;
+}
+
+.user-popup-menu.is-pending-friend .button-alter-friend,
+.user-popup-menu.has-ban-unban.is-not-banned .button-ban,
+.user-popup-menu.has-ban-unban.is-banned .button-unban{
+	display:flex;
+}
+.user-popup-menu .option-button img{
+    width: 20px;
+    height: 20px;
+    float: left;
+}
+@media screen and (max-width: 300px){
+	.user-popup-menu .right{
+		padding-left:0;
+		padding-top:10px;
+	}
+	.user-popup-menu.generic-popup-menu .inner{
+		flex-direction:column;
+		margin-left:auto;
+		margin-right:auto;
+		padding-left:10px;
+		padding-right:10px;
+		padding-bottom:10px;
+	}
+}

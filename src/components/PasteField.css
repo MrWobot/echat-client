@@ -1,0 +1,66 @@
+.paste-field{
+	width:300px;
+    max-width: 100%;
+	margin-left:auto;
+	margin-right:auto;
+	padding:6px;
+	border:2px solid var(--color-4);
+	border-radius:4px;
+	color:white;
+	box-sizing:border-box;
+	margin-top:10px;
+	display:flex;
+	flex-direction:row;
+}
+.paste-field.focus{
+	border:2px solid var(--color-5);
+}
+.paste-field .prefix{
+	color:var(--color-6);
+}
+.paste-field .text-box{
+	border:none;
+	padding:6px;
+	box-sizing:border-box;
+    background-color: var(--color-9);
+	width:100%;
+	color:var(--color-5);
+	font-style: italic;
+	font-size:16px;
+}
+.paste-field .text-box:focus{
+	border:none;
+	outline:none;
+}
+.paste-field .text-box::placeholder {
+	color:var(--color-3);
+	font-weight:bold;
+	font-size:16px;
+	font-style: normal;
+}
+.paste-field .spinner {
+	position:relative;
+	width:24px;
+	height:24px;
+    margin-top: auto;
+    margin-bottom: auto;
+	margin-left:4px;
+}
+.paste-field .spinner div {
+	width: 24px;
+	height: 24px;
+	margin: 0px;
+	border-width:4px;
+}
+.paste-field .tick,
+.paste-field .cross {
+	width:28px;
+	height:28px;
+	margin-left:4px;
+	display:none;
+} 
+.paste-field.valid .tick,
+.paste-field.invalid .cross,
+.paste-field.loading .spinner {
+	display:block;	
+}

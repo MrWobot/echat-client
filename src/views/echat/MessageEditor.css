@@ -1,0 +1,10 @@
+.message-editor{
+	margin-right:5px;
+}
+.message-editor .conversation-input{
+	background-color:var(--color-background-4);
+	border-radius:3px;
+}
+.message-editor.busy .spinner{
+	display:block;
+}

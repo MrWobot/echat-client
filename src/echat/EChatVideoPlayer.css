@@ -1,0 +1,13 @@
+
+.video-player .slider{
+	background-color:var(--color-font-1);
+}
+.video-player .slider .handle{
+	background-color:var(--color-font-3);
+}
+.video-player .slider .handle.active{
+	background-color:var(--color-font-2);
+}
+.video-player .progress-bar .bar{
+	background-color:var(--color-font-1);
+}

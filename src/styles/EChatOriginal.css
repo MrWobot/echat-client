@@ -1,0 +1,31 @@
+:root {
+	--border-thickness-1:1px solid;
+	--color-0:black;
+	--color-background:white;
+	--color-background-2:white;
+	--color-empty-image-background:#dddddd;
+	--color-background-3:white;
+	--color-font-0:white;
+	--color-footer:rgb(220,220,220);
+	--color-2:rgb(220,220,220);
+	--above-can-probably-go:red;
+	--color-3:rgb(200,200,200);
+	--color-placeholder:rgb(200,200,200);
+	--color-forgot-password-text:rgb(200,200,200);
+	--color-4:rgb(177, 193, 213);
+	--color-5:rgb(75, 121, 161);
+	--color-log-in-text-box-border:rgb(171, 173, 179);
+	--color-font-1:rgb(59, 89, 152);
+	--color-button-guest-border:rgb(237, 177, 0);
+	--color-button-guest:rgb(255, 201, 6);
+	--color-button-log-in:rgb(209	72	54);
+	--color-button-log-in-border: rgb(171,56,39);
+	--color-button-register-border: rgb(59, 89, 129);
+	--color-button-register: rgb(75, 121, 161);
+	--color-message-timestamp: rgb(137, 137, 137);
+	--color-home-button: rgb(108, 147, 210);
+	--color-message-text: black;
+	--color-text-input-background: white;
+	--color-error-1: rgb(255, 40, 40);
+	--color-popup-shadow:transparent;
+}

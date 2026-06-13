@@ -1,0 +1,10 @@
+.content{
+	color:var(--color-message-text);
+	padding-right:5px;
+}
+.content .emoticon{
+	width:16px;
+	height:16px;
+	display:inline-block;
+	vertical-align:text-bottom;
+}

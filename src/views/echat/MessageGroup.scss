@@ -1,0 +1,109 @@
+.message-group{
+	position:relative;
+	padding:3px;
+	box-sizing:border-box;
+}
+.message-group .inner{
+	background-color:var(--color-background-3);
+	position:relative;
+	min-height:40px;
+	border-radius:6px;
+}
+.message-group.highlight .inner{
+	background-color:var(--color-background-4);
+}
+.message-group .ignored-inner{
+	color:var(--color-message-timestamp);
+	font-size:12px;
+	line-height:26px;
+	background-color:var(--color-background-3);
+	position:relative;
+	display:flex;
+	flex-direction:row;
+}
+.message-group .ignored-description{
+	padding-right:10px;
+	padding-left:3px;
+}
+.message-group.show-ignored .ignored-inner{
+	height:26px;
+}
+.message-group .button-hide,
+.message-group.show-ignored .button-show{
+	display:none;
+}
+.message-group .button-show .img-wrapper,
+.message-group .button-hide .img-wrapper{
+	height:20px;
+	width:20px;
+}
+.message-group .button-show,
+.message-group.show-ignored .button-hide{
+	display:flex;
+}
+.message-group .top-right{
+}
+.message-group{
+	.top{
+		padding-left:3px;
+		display:flex;
+		flex-direction:row;
+		.avatar{
+			
+		}
+		.top-right{
+			height:36px;
+			line-height: 14px;
+			overflow: hidden;
+			display:flex;
+			flex-direction:column;
+			flex-grow:1;
+			padding-left:3px;
+			.from{
+				cursor: pointer;
+				font-size: 11px;
+				font-weight: bold;
+				color: var(--color-font-1);
+				text-overflow: ellipsis;
+				overflow:hidden;
+				white-space: nowrap;
+				padding-left:3px;
+				margin-top:auto;
+			}
+			.sent-at{
+				margin: 1px 0 0 5px;
+				margin-bottom:auto;
+				color:var(--color-message-timestamp);
+				font-size: 9px;
+				vertical-align: baseline;
+			}
+		}
+	}
+	.bottom{
+		line-height: 18px;
+		font-size: 15px;
+		word-wrap: break-word;
+		word-break: normal;
+		overflow: hidden;
+		color:var(--color-message-text);
+		padding-bottom:3px;
+	}
+}
+
+@media screen and (min-width: 350px){
+	
+	.message-group{ 
+		.bottom{
+			margin-left:36px;
+		}
+		.top{
+			padding-top:6px;
+			.from{
+				padding-left:0px;
+			}
+			.sent-at{
+				margin-left:0px;
+			}
+		}
+	}
+}

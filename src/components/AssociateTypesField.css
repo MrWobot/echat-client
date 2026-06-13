@@ -1,0 +1,17 @@
+.associate-types-field{
+	height:100%;
+	display:flex;
+	flex-direction:row;
+}.associate-types-field .entries{
+	height:100%;
+}
+.associate-types-field .expand-button,
+.associate-types-field .edit-button {
+	width:20px;
+	height:20px;
+}
+.associate-types-field .expand-button img,
+.associate-types-field .edit-button img{
+	width:100%;
+	height:100%;
+}

@@ -1,0 +1,67 @@
+.emoticons-menu{
+    width: 800px;
+    height: auto;
+	min-height:100px;
+	display:none;
+	flex-direction:column;
+	z-index:100;
+	max-height:calc(100% - 100px);
+}
+.emoticons-menu .img-wrapper{
+	height:20px;
+	width:20px;
+}
+.emoticons-menu.generic-popup-menu{
+	max-height:calc(100% - 100px);
+}
+.emoticons-menu.visible{
+	display:flex;
+}
+.emoticons-menu .emoticons{
+	
+}
+.emoticons-menu .category{
+	display:flex;
+	flex-direction:column;
+}
+.emoticons-menu .category .title{
+	
+}
+.emoticons-menu .category .title button{
+    flex-direction: row-reverse;
+}
+.emoticons-menu .category .title button .text{
+	padding-right:10px;
+	font-size:16px;
+}
+.emoticons-menu .category .entries{
+	display:none;
+}
+.emoticons-menu .category.expanded .entries{
+	display:block;
+}
+.emoticons-menu .category .entries .emoticon{
+	width:40px;
+	height:40px;
+	padding:2px;
+	float:left;
+	box-sizing:border-box;
+	cursor:pointer;
+}
+.emoticons-menu .category .entries .emoticon:hover{
+	padding:0px;
+}
+.emoticons-menu .heading{
+	padding-bottom:4px;
+}
+.emoticons-menu .heading .text{
+	font-size:14px;
+	font-weight:bold;
+}
+.emoticons-menu .heading .image-hover-text-button{
+	padding:0px;
+	padding-left:10px;
+}
+.emoticons-menu .top-bar{
+	
+}

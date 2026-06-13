@@ -1,0 +1,31 @@
+.expandable{
+}
+.expandable > .tab{
+	display:flex;
+	flex-direction:row;
+	cursor:pointer;
+}
+.expandable > .tab .title{
+	width:100%;
+	box-sizing:border-box;
+}
+.expandable > .inner{
+	
+}
+.expandable > .tab > .button-collapse, .expandable > .tab > .button-expand{
+	width:20px;
+	height:20px;
+	display:block;
+}
+.expandable > .tab > .button-collapse img, .expandable >.tab > .button-expand img{
+	width:100%;
+	height:100%;
+}
+.expandable.expanded > .tab >.button-expand{
+	display:none;
+	flex-shrink:0;
+}
+.expandable.collapsed >.tab > .button-collapse{
+	display:none;
+	flex-shrink:0;
+}

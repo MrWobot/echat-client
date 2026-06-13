@@ -1,0 +1,42 @@
+.messages{
+	width:100%;
+	background-color: var(--color-background-2);
+	border:var(--border-thickness-1) var(--color-4);
+	flex-grow:1;
+	box-sizing:border-box;
+	overflow:hidden;
+	display:flex;
+	flex-direction:column;
+	min-height:20px;
+	position:relative;
+	.no-entries{
+		display:none;
+	}
+	> .entries-wrapper{
+		height: 100%;
+		position: relative;
+		display:block;
+		overflow: hidden;
+		display:flex;
+		flex-direction:row;
+		> .entries{
+			width:100%;
+			max-height:100%;
+			box-sizing:border-box;
+			overflow-y:hidden;
+			overflow-x:hidden;
+			flex-grow:1;
+			flex-basis:0;
+		}
+	}
+}
+.loaded-successfully{
+	.messages{		
+		.no-entries{
+			display:block;
+		}
+		&.has-messages > .no-entries{
+			display:none;
+		}
+	}
+}

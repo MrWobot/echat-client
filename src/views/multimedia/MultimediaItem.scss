@@ -1,0 +1,63 @@
+.multimedia-item{
+    aspect-ratio: 1;
+	position:relative;
+	.img-wrapper{
+		aspect-ratio:1;
+		background-color:var(--color-background-2);
+		position:relative;
+		width:100%;
+		height:100%;
+		img{
+			display:none;
+			object-fit:contain;
+			height: 100%;
+			width: 100%;
+			&.error{
+				display:none;
+			}
+			&.loaded{
+				display:block;
+			}
+		}
+	}	
+	
+	.options{
+		height:auto;
+		padding:1px;
+		box-sizing:border-box;
+		display:flex;
+		flex-direction:row;
+		top:5px;
+		left:5px;
+		position:absolute;
+		background-color:var(--color-background-2);
+		padding-right:6px;
+	}
+	.button-delete,
+	.button-expand-options{
+		border-radius:9999px;
+	}
+	.button-delete{
+		width: 30px;
+		height: 30px;
+		bottom:0px;
+		right:0px;
+		margin-right:10px;
+	}
+	.button-expand-options{
+		width: 26px;
+		height: 26px;
+		margin-top:auto;
+	}
+	.spinner{
+		display:none;
+		width:30px;
+		height:30px;
+		position:absolute;
+		left:calc(50% - 15px);
+		top:calc(50% - 15px);
+	}
+	&.status-pending-upload .spinner{
+		display:block;
+	}
+}

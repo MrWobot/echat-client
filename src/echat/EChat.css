@@ -1,0 +1,30 @@
+.user-profiles-panel{
+	border:var(--border-thickness-1) var(--color-4);
+	color:var(--color-font-1);
+}
+.generic-popup-menu{
+	border-bottom:var(--border-thickness-1) var(--color-font-1);
+	color:var(--color-font-1);
+}
+.generic-popup-menu > .inner{
+	background-color:var(--color-background-3);
+}
+.generic-popup-menu .heading{
+	font-weight:bold;
+}
+.edit-button{
+	cursor:pointer;
+}
+.text-box,
+.multi-select{
+	color:var(--color-font-1);
+}
+.editable-text-field
+{
+	background-color:var(--color-background-2);
+}
+.editable-text-field input:focus,
+.editable-text-field textarea:focus {
+    outline: none !important;
+    border:1px solid var(--color-active-entry-border);
+}

@@ -1,0 +1,6 @@
+.location-summary{
+	background-color:var(--color-background-2);
+}
+.location-summary .edit-button{
+	padding:2px;
+}

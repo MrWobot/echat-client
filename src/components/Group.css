@@ -1,0 +1,6 @@
+.group{
+	box-sizing:border-box;
+	display:inline-block;
+	float:left;
+	width:100%;
+}

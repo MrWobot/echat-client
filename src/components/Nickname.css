@@ -1,0 +1,29 @@
+.nickname{
+	padding-left:3px;
+    font-size: 15px;
+	color:var(--color-5);
+	overflow:hidden;
+	max-width:100%;
+	flex-direction:row;
+	padding-right:5px;
+	font-weight:bold;
+	display:none;
+}
+.nickname.has-value{
+	display:flex;
+}
+.nickname .prefix{
+    text-overflow: ellipsis;
+    overflow: hidden;
+	flex-shrink:0;
+    line-height: 20px;
+}
+.nickname .value{
+	color:var(--color-4);
+	padding-left:8px;
+	font-family:cursive;
+	text-overflow: ellipsis;
+    overflow: hidden;
+    line-height: 20px;
+	flex-shrink:1;
+}

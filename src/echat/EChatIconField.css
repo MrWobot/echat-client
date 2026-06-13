@@ -1,0 +1,10 @@
+.icon-field{
+	
+}
+.icon-field.multiple-entries .editable-text-field{
+    background-color: var(--color-2);
+}
+.icon-field .extra-info{
+	color:var(--color-font-5);
+	font-weight:lighter;
+}

@@ -1,0 +1,54 @@
+.e-chat{
+	
+}
+.e-chat .background-image{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+	width:100%;
+	height:100%;
+	object-fit: cover
+}
+.e-chat .main-content > .rooms,
+.e-chat .main-content > .users,
+.e-chat .main-content > .pms,
+.e-chat .main-content > .nearby,
+.e-chat .main-content > .walls,
+.e-chat .main-content > .calendar,
+.e-chat .room{
+	display:none;
+	flex-grow:1;
+}
+.e-chat.showing-rooms .rooms,
+.e-chat.showing-walls .walls,
+.e-chat.showing-nearby .nearby{
+	display:flex;
+}
+.e-chat.showing-rooms .room.visible{
+	display:flex;
+}
+.e-chat.showing-users .users{
+	display:flex;
+}
+.e-chat .pms{
+	display:none;
+}
+.e-chat.showing-pms .pms{
+	display:flex;
+}
+.e-chat.showing-walls .walls{
+	display:flex;
+}
+.e-chat.showing-calendar .calendar{
+	display:flex;
+}
+
+.menu > .child{
+	flex-grow:1;
+	flex-direction:column;
+	display:flex;
+}
+.menu > .child .rooms-users{
+	flex-direction:column;
+	flex-grow:1;
+}

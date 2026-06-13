@@ -1,0 +1,15 @@
+.generic-popup-menu{
+    background-color: var(--color-background-2);
+    border: var(--border-thickness-1) var(--color-4);
+	box-shadow: 0px 0px 16px 0px var(--color-popup-shadow);
+	max-width:calc(100% - 10px);
+	max-height:calc(100% - 10px);
+	transform:translate(-50%,-50%);
+	position:absolute;
+	top:50%;
+	left:50%;
+}
+.generic-popup-menu-blocker .shade{
+	background-color:black;
+	opacity:0.5;
+}	

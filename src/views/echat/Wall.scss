@@ -1,0 +1,60 @@
+.wall{
+	display:none;
+	margin-left:auto;
+	margin-right:auto;
+	padding-top:10px;
+	padding-bottom:10px;
+    padding-right: 3px;
+    padding-left: 3px;
+	box-sizing:border-box;
+    background-color: var(--color-background-2);
+	max-width:600px;
+	.messages{
+		margin-top:10px;
+		background-color:transparent;
+		.wall-post{
+			margin-top:0px; 
+			margin-bottom:20px; 
+		}
+	}
+	&.visible{
+		display:flex;
+	}
+	.conversation{
+		width:100%;
+		.conversation-input{
+			>.main{
+			}
+		}
+	}
+	.conversation-input{
+		background-color:var(--color-background-4);
+		border-radius:3px;
+	}
+	.entries-wrapper{
+	}
+	.entries{
+		padding-right:3px;
+		max-width:100%;
+	}
+	.wall-post{	
+		max-width:calc(100% - 20px);
+		margin-right:auto;
+	}
+	
+	>.conversation-input{
+
+		background-color:var(--color-background-3);
+	    width: calc(100% - 33px);
+		box-sizing:border-box;
+	}
+	@media screen and (max-width: 400px){
+		>.conversation-input{
+			width: calc(100% - 23px);
+		}
+		.wall-post{	
+			max-width:calc(100% - 10px);
+			margin-right:auto;
+		}
+	}
+}

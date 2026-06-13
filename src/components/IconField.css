@@ -1,0 +1,171 @@
+.icon-field{
+	position:relative;
+	box-sizing:border-box;
+	margin-top:4px;
+	padding:3px;
+	box-sizing:border-box;
+	min-width:100px;
+}
+.icon-field.not-visible{
+    display:none;
+}
+.icon-field> .text,
+.icon-field .text-box,
+.icon-field .text-block{
+	font-size:14px;
+	height:auto;
+	min-height:auto;
+}
+.icon-field.multi-line{
+	min-height:36px;
+}
+.icon-field.not-multi-line{
+	display:flex;
+	flex-direction:row;
+}
+.icon-field.multi-line{
+	display:block;
+}
+.icon-field .icon{
+	box-sizing:border-box;
+	margin: auto;
+	display:flex;
+	flex-direction:column;
+	flex-shrink: 0;
+	width:30px;
+	padding:3px;
+}
+.icon-field.multi-line .icon{
+	float:left;
+	margin-right:6px;
+}
+.icon-field.not-multi-line .icon{
+	height:100%;
+}
+.icon-field .icon img{
+   display: block;
+   width: 100%;
+   height: auto; /* maintain aspect ratio*/
+   margin: auto;
+}
+.icon-field .rhs{
+	flex-grow:1;
+	display:flex;
+	flex-direction:column;
+}
+.icon-field .title{
+	font-size:12px;
+	line-height:12px;
+	font-weight:bold;
+	height:12px;
+}
+.icon-field .extra-info{
+	font-size:10px;
+	line-height:12px;
+	font-weight:bold;
+	height:12px;
+	padding-left:4px;
+}
+.icon-field.multiple-entries{
+	display:block;
+}
+.icon-field.multiple-entries .title-above-text{
+    display: inline-block;
+}
+.icon-field.multiple-entries .icon{
+    display: inline-block;
+	margin-right:6px;
+}
+.icon-field.multiple-entries .editable-text-field{
+}
+.icon-field .select select{
+}
+.icon-field.not-multi-line.multiple-entries .editable-text-field,
+.icon-field.not-multi-line.multiple-entries .select{
+	height:100%;
+}
+.icon-field.not-multi-line.multiple-entries .select select{
+	height:100%;
+	padding:0px;
+	margin:0px;
+	box-sizing:border-box;
+}
+.icon-field.multi-line .title{
+	margin-bottom:3px;
+}
+.icon-field .rhs .top-row{
+	padding-left:1px;
+	height:12px;
+	display:flex;
+	flex-direction:row;
+	align-items:start;
+	
+}
+.icon-field .rhs .top-row .edit-button{
+	width:12px;
+	height:12px;
+	position:relative;
+	top:-3px;
+	margin-left:4px;
+}
+.icon-field .rhs .top-row .edit-button img{
+	width:100%;
+	height:100%;
+}
+.icon-field .rhs .bottom-row{
+	flex-grow:1;
+	padding-top:2px;
+	box-sizing:border-box;
+	height:22px;
+}
+.icon-field .rhs .bottom-row .select,
+.icon-field .rhs .bottom-row .multi-select{
+	min-height:auto;
+}
+.icon-field .text-block{
+	width:100%;
+	line-height:16px;
+}
+.icon-field.multi-line .text-block{
+	margin:0px;
+	padding:0px;
+	white-space:pre-wrap;
+	left:0px;
+}
+.icon-field.not-multi-line .text-block{
+	width:100%;
+	padding-left:3px;
+	border:1px solid transparent;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+    overflow: hidden;
+}
+.icon-field .editable-text-field{
+	width:100%;
+	font-size:16px;
+	box-sizing:border-box;
+}
+.icon-field.multi-line .editable-text-field{
+	margin:0px;
+	padding:0px;
+	white-space:pre-wrap;
+	left:0px;
+	display:block;
+}
+.icon-field.not-multi-line .editable-text-field.not-editing .text-box{
+	border:1px solid transparent;
+}
+.icon-field.not-multi-line .editable-text-field.not-editing .text-box.invalid-border{
+	border:1px solid var(--color-error-1);
+}
+.icon-field.not-multi-line .editable-text-field{
+}
+.icon-field.multi-line .editable-text-field.editing .text-box{
+    height: 100px;
+}
+.icon-field.multi-line .editable-text-field.editing .icon{
+    display:none
+}
+.icon-field.multi-line .editable-text-field .edit-button{
+    float:right;
+}

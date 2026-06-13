@@ -1,0 +1,8 @@
+.associates-menu{
+	display:flex;
+	flex-direction:column;
+	padding-top:4px;
+	flex-basis:170px;
+	flex-grow:0;
+	flex-shrink:0;
+}

@@ -1,0 +1,77 @@
+.associates-editor-panel{
+	display:flex;
+	flex-direction:column;
+	width:100%;
+}
+.associates-editor-panel .menu button{
+	float:left;
+}
+.associates-editor-panel .menu{
+	padding-left:10px;
+	box-sizing:border-box;
+    background-color: var(--color-background-2);
+	margin-right:2px;
+	display:block;
+	height:auto;
+}
+.associates-editor-panel .main{
+	flex-grow:1;
+	overflow:hidden;
+	position:relative;
+}
+.associates-editor-panel .scroller{
+	display:flex;
+	flex-grow:1;
+	flex-shrink:1;
+}
+.associates-editor-panel .associate-entries{
+	height:100%
+}
+.associates-editor-panel .received-requests,
+.associates-editor-panel .my-associates,
+.associates-editor-panel .sent-requests,
+.associates-editor-panel .add-associates{
+	display:none;
+}
+.associates-editor-panel.received-requests-visible .received-requests,
+.associates-editor-panel.my-associates-visible .my-associates,
+.associates-editor-panel.sent-requests-visible .sent-requests,
+.associates-editor-panel.add-associates-visible .add-associates{
+	display:flex;
+}
+.associates-editor-panel.received-requests-visible .image-hover-text-button.received-requests-button .text,
+.associates-editor-panel.my-associates-visible .image-hover-text-button.my-associates-button .text,
+.associates-editor-panel.sent-requests-visible .image-hover-text-button.sent-requests-button .text,
+.associates-editor-panel.add-associates-visible .image-hover-text-button.add-associates-button .text{
+	text-decoration:underline;
+	color:var(--color-font-2);
+}
+.associate-entries .entries{
+	position:relative;
+	padding-left:3px;
+}
+.associate-entries .entries{
+	position:relative;
+	padding-left:3px;
+}
+.associate-entries.has-no-entries .no-entries{
+	display:block;
+}
+.associate-entries .no-entries{
+	display:none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.associate-entries .entries .associates-entry{
+	margin-right:3px;
+}
+.width-css-updater-associates-editor.width-1 .associates-entry{
+	width:calc(50% - 3px);
+	float:left;
+}
+.width-css-updater-associates-editor.width-2 .associates-entry{
+	width:calc(33.3% - 3px);
+	float:left;
+}

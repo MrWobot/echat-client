@@ -1,0 +1,15 @@
+.outside{
+    overflow: hidden;
+	max-width:100%;
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    padding: 0 0 0 0;
+    width: 100%;
+}
+.outside .background-image{
+	min-width:100%;
+	min-height:100%;
+	justify-content:center;
+}

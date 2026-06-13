@@ -1,0 +1,20 @@
+.nickname-editor{
+	max-width:50%;
+	box-sizing:border-box;
+	min-width:83px;
+	height:30px;
+	background-color:var(--color-9);
+	color:var(--color-5);
+	border:2px solid var(--color-9);
+	padding:2px;
+	padding-left:6px;
+	font-size:16px;
+	outline:none;
+	font-family:cursive;
+	overflow:hidden;
+	resize: none;
+}
+input.nickname-editor:focus{
+	outline:none;
+	border:2px solid var(--color-4);
+}

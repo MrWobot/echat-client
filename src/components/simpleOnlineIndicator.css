@@ -1,0 +1,8 @@
+.simple-online-indicator{
+	width:10px;
+	height:10px;
+	border-radius:9999px;
+}
+.online .simple-online-indicator{
+	
+}

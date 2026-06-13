@@ -1,0 +1,24 @@
+.account-button{
+	border-radius:9999px;
+	display:flex;
+	flex-direction:column;
+	align-items: center;
+	justify-content: center;
+	cursor:pointer;
+}
+.account-button img{
+	width:100%;
+	height:100%;
+	display:none;
+}
+.account-button.has-image img{
+	display:block;
+}
+.account-button .text{
+	text-align:center;
+	line-height:20px;
+	margin:0px auto;
+}
+.account-button.has-image .text{
+	display:none;
+}

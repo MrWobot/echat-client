@@ -1,0 +1,23 @@
+.inside{
+	position: relative;
+    max-width: 100%;
+	min-width:200px;
+    height: 100%;
+    margin: 0px auto;
+	box-sizing:border-box;
+	display:flex;
+	flex-direction:column;
+}
+.inside .main-content{
+	display:flex;
+	flex-grow:1;
+    overflow: hidden;
+}
+.signed-in .inside{
+	background-color:var(--color-background);
+}
+@media screen and (max-width: 500px){
+	.exclude.inside{
+		flex-direction: column;
+	}
+}

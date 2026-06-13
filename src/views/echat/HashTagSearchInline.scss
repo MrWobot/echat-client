@@ -1,0 +1,23 @@
+.hash-tag-search-inline{
+	.current-hash-tag{
+		color: var(--color-hash-tag);
+		font-weight:bold;
+		padding-left:6px;
+		cursor:pointer;
+	}
+	.entries{
+		.hash-tag{
+			padding-left: 3px;
+			padding-right: 5px;
+			font-size: 14px;
+			line-height: 16px;
+			float:left;
+			box-sizing:border-box;
+			border:1px solid transparent;
+			&.selected{
+				border-color:var(--color-font-1);
+			}
+
+		}
+	}
+}

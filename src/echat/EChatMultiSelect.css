@@ -1,0 +1,31 @@
+.multi-select{
+	background-color:var(--color-background-2);
+	box-sizing:border-box;
+	cursor:pointer;
+}
+.multi-select .expand-button,
+.multi-select .collapse-button{
+	border:0;
+	outline:0;
+}
+.multi-select.expanded .items {
+    background-color: var(--color-background-2);
+	border:0px;
+	box-shadow:0px 0px 16px 0px var(--color-popup-shadow);
+}
+
+.multi-select.expanded .items .item.selected,
+.multi-select.expanded .items .item{
+    background-color: var(--color-background-3);
+}
+.multi-select.expanded .items .item.selected
+{
+    color: var(--color-font-2);
+}
+
+
+
+.notusingsdfsdf.multi-select .items{
+    background-color: var(--color-1);
+	
+}

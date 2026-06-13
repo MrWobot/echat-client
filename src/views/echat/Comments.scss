@@ -1,0 +1,21 @@
+.comments{
+    max-height: 200px;
+	>.messages{
+		>.entries-wrapper{
+			position:relative;
+			box-sizing:border-box;
+			padding:3px;
+			background-color:var(--color-background-2);
+			>.entries{
+				flex-grow: 1;
+				max-height: 100%;
+				flex-shrink: 1;
+				height:auto;
+			}
+			>.scroll-bar.vertical{
+				height: 100%;
+				height: auto;
+			}
+		}
+	}
+}

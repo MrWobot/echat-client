@@ -1,0 +1,29 @@
+.administrator{
+	margin-top:3px;
+	display:flex;
+	flex-direction:row;
+	background-color:var(--color-background-3);
+	padding:3px;
+	.rhs{
+		display:flex;
+		flex-direction:column;
+		flex-grow:1;
+		.top{
+			display:flex;
+			flex-direction:row;
+			height:24px;
+			.username{
+				flex-grow:1;
+				padding-left:3px;
+				font-size:14px;
+			}
+		}
+		.privilages{
+			margin-top:3px;
+		}
+		.remove-button{
+			width:24px;
+			height:24px;
+		}
+	}
+}

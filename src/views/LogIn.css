@@ -1,0 +1,118 @@
+.log-in{
+}
+.log-in > .inner{
+	border:1px solid var(--color-5);
+}
+.log-in > .title{
+	display:flex;
+	flex-direction:row;
+}
+.log-in > .title .text{
+	padding-left:2px;
+}
+.log-in .fields{
+	display:flex;
+	flex-direction:column;
+	padding-bottom:6px;
+}
+.log-in .fields .field{
+    width: 100%;
+    margin: auto;
+    margin: auto;
+    margin-top: 6px;
+}
+.log-in.email-invalid .fields .text-box-email,
+.log-in.password-invalid .fields .text-box-password,
+.log-in.confirmation-email-invalid .fields .text-box-confirmation-email{ 
+}
+.log-in .fields .error-message{
+	display:none;
+    margin: auto;
+}
+.log-in.error-message-visible .fields .error-message,
+.log-in.info-message-visible .fields .info-message{
+	display:block;
+}
+.log-in .fields .info-message {
+    color: var(--color-font-4);
+    font-size: 14px;
+    line-height: 14px;
+    margin-top: 3px;
+    width: 90%;
+    text-align: center;
+	font-weight:bold;
+	margin-left:auto;
+	margin-right:auto;
+}
+.log-in .fields .text-box::placeholder{
+}
+.log-in .fields button{
+	display:none;
+}
+.log-in .fields > button:focus{
+}
+
+.log-in .title .button-switch-to-forgot-password{
+	border:0;
+	text-decoration:underline;
+}
+.log-in .title .button-switch-to-forgot-password:focus{
+}
+.log-in.log-in-action .button-log-in,
+.log-in.log-in-action .button-switch-to-forgot-password,
+.log-in.log-in-action .button-switch-to-register
+{
+	display:block;
+}
+.log-in .optional{
+}
+.log-in .optional,
+.log-in.log-in-action .confirmation-email-field{
+	display:none;
+}
+.log-in.forgot-password-action .button-switch-to-forgot-password,
+.log-in.forgot-password-action .confirmation-email-field,
+.log-in.forgot-password-action .username-field,
+.log-in.forgot-password-action .password-field,
+.log-in.guest-action .button-switch-to-forgot-password,
+.log-in.guest-action .confirmation-email-field,
+.log-in.guest-action .email-field,
+.log-in.guest-action .password-field,
+.log-in.guest-action .button-switch-to-guest,
+.log-in.log-in-action .button-switch-to-log-in,
+.log-in.register-action .button-switch-to-register,
+.log-in.log-in-action .email-field,
+.log-in.log-in-action .username-field{
+	display:none;
+}
+.log-in.register-action .button-register,
+.log-in.register-action .button-switch-to-log-in,
+.log-in.forgot-password-action .button-send-reset-email,
+.log-in.forgot-password-action .button-switch-to-log-in,
+.log-in.forgot-password-action .button-switch-to-register,
+.log-in.guest-action .username-field,
+.log-in.guest-action .button-guest,
+.log-in.log-in-action.email-password-log-in-enabled .email-field,
+.log-in.log-in-action.username-password-log-in-enabled .username-field{
+	display:block;
+}
+
+.log-in.register-action.registration-email-optional .email-field .optional,
+.log-in.register-action.registration-email-optional .confirmation-email-field .optional{
+	display:inline-block;
+}
+.log-in.forgot-password-action .button-switch-to-log-in,
+.log-in.forgot-password-action .button-switch-to-guest,
+.log-in.forgot-password-action .button-switch-to-register{	
+}
+.log-in .spinner{
+    margin-left: auto;
+    margin-right: auto;
+	display:none;
+}
+.log-in.busy .spinner{
+	display:block;
+}
+.log-in.busy .fields{
+	opacity:0.6;
+}
